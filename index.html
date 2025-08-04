@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>The Pokemon</title>
+        <link rel="stylesheet" href="style.css"/>
+    </head>
+    <body>
+        <div class="container">
+            <h1>The Pokemon Cards</h1>
+            <form id="pokemonForm">
+                <input type="number" id="count" placeholder="No. of Pokemon" min="1" max="100" required/>
+                <select id="type" required>
+                    <option value="">Select Type</option>
+                    <option value="fire">Fire</option>
+                    <option value="water">Water</option>
+                    <option value="grass">Grass</option>
+                    <option value="electric">Electric</option>
+                    <option value="psychic">Psychic</option>
+                    <option value="normal">Normal</option>
+                </select>
+                <button type="submit">Show Cards</button>
+            </form>
+            <div id="cardsContainer"></div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
